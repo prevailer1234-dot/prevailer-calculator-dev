@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Money Converter</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body data-theme="light">
+
+  <div class="container">
+    <h2>Live Money Converter</h2>
+
+    <button id="themeToggle">🌙 Dark Mode</button>
+
+    <input type="number" id="amount" placeholder="Enter amount">
+
+    <div class="row">
+      <select id="from"></select>
+      <button id="swapBtn">⇄</button>
+      <select id="to"></select>
+    </div>
+
+    <button id="convertBtn">Convert</button>
+
+    <h3 id="result">Converted Amount: —</h3>
+
+    <canvas id="chart" width="300" height="150"></canvas>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
